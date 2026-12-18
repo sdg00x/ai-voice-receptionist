@@ -1,0 +1,27 @@
+{
+  "name": "ai-voice-receptionist",
+  "version": "1.0.0",
+  "description": "An AI receptionist that answers the phone, books appointments, takes messages and hands the owner a summary of every call.",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "start": "tsx src/server.ts",
+    "simulate": "tsx scripts/simulate.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test test/*.test.ts"
+  },
+  "keywords": ["voice-agent", "twilio", "claude", "receptionist", "booking", "clinic"],
+  "author": "Samuel Ayo",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.22.0",
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}

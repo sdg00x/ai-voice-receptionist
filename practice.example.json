@@ -1,0 +1,28 @@
+{
+  "name": "Brightside Dental",
+  "type": "private dental practice",
+  "address": "48 High Road, Leyton, London E10",
+  "receptionistName": "Ella",
+  "hours": {
+    "mon": ["09:00", "17:30"],
+    "tue": ["09:00", "17:30"],
+    "wed": ["09:00", "19:00"],
+    "thu": ["09:00", "17:30"],
+    "fri": ["09:00", "16:00"],
+    "sat": ["09:00", "13:00"],
+    "sun": null
+  },
+  "services": [
+    { "id": "checkup", "name": "check-up", "price": 60, "minutes": 30, "aliases": ["check up", "checkup", "check-up", "exam", "routine"] },
+    { "id": "hygiene", "name": "hygienist clean", "price": 75, "minutes": 45, "aliases": ["hygienist", "clean", "scale", "polish"] },
+    { "id": "emergency", "name": "emergency appointment", "price": 95, "minutes": 30, "aliases": ["emergency", "pain", "toothache", "broken", "chipped", "swelling", "hurts"] },
+    { "id": "whitening", "name": "whitening consultation", "price": 0, "minutes": 20, "aliases": ["whitening", "whiten", "white teeth"] },
+    { "id": "invisalign", "name": "Invisalign consultation", "price": 0, "minutes": 30, "aliases": ["invisalign", "aligners", "straighten", "braces"] }
+  ],
+  "faqs": [
+    "We are a private practice and do not take NHS patients",
+    "Parking is free on Church Road behind the practice",
+    "We take card, Apple Pay and Google Pay",
+    "New patients pay a £20 deposit when booking, taken off the bill"
+  ]
+}
